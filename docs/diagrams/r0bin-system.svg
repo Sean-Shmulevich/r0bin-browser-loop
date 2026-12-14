@@ -1,0 +1,150 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<!-- svg-source:excalidraw -->
+<metadata/>
+<defs/>
+<rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+<g stroke-linecap="round" transform="translate(0 0) rotate(0 800 450)">
+<path d="M0 0 L1600 0 L1600 900 L0 900" stroke="none" stroke-width="0" fill="#ffffff"/>
+<path d="M0 0 C322.33 0, 644.66 0, 1600 0 M0 0 C521.59 0, 1043.19 0, 1600 0 M1600 0 C1600 344.91, 1600 689.82, 1600 900 M1600 0 C1600 352.11, 1600 704.22, 1600 900 M1600 900 C1071.71 900, 543.42 900, 0 900 M1600 900 C1192.65 900, 785.3 900, 0 900 M0 900 C0 555.47, 0 210.94, 0 0 M0 900 C0 636.35, 0 372.71, 0 0" stroke="transparent" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(66 45) rotate(0 328.641 31.050)">
+<text x="0" y="45.631" font-family="sans-serif" font-size="54px" fill="#182d46" text-anchor="start" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Where the browser loop fits</text>
+</g>
+<g transform="translate(69 125) rotate(0 384.439 16.100)">
+<text x="0" y="23.661" font-family="sans-serif" font-size="28px" fill="#087463" text-anchor="start" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">r0bin   ·   Personal and agent capabilities ship as MCP plugins</text>
+</g>
+<g stroke-linecap="round">
+<g transform="translate(70 185) rotate(0 730 0)">
+<path d="M0 0 C294.94 1.6, 588.49 2.53, 1460 0 M0 0 C428.25 0.02, 857.34 -0.48, 1460 0" stroke="#d5e1e8" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round" transform="translate(65 450) rotate(0 182.5 90)">
+<path d="M32 0 C125.57 -2.49, 219.93 -3.16, 333 0 C353.46 -2.5, 366.4 10.03, 365 32 C361.97 74.67, 364.65 111.04, 365 148 C361.91 167.56, 353.78 181.83, 333 180 C232.78 174.08, 133.54 177.61, 32 180 C12.15 178.75, 2.15 166.34, 0 148 C1.16 103.8, -2.14 58.13, 0 32 C-2.59 8.77, 7.22 -0.34, 32 0" stroke="none" stroke-width="0" fill="#eaf4ff"/>
+<path d="M32 0 C91.75 0.78, 154.24 2.91, 333 0 M32 0 C137.62 0.02, 242.38 0.58, 333 0 M333 0 C352.64 -1.85, 364.62 9.66, 365 32 M333 0 C356.49 1.18, 364 11.06, 365 32 M365 32 C367.34 62.83, 365.22 98.97, 365 148 M365 32 C364.84 59.5, 364.62 87.13, 365 148 M365 148 C366.67 170.34, 353.7 178.38, 333 180 M365 148 C363.79 170.17, 354.93 178.93, 333 180 M333 180 C236.73 182.06, 139.53 182.41, 32 180 M333 180 C217.56 182.75, 103.76 182.61, 32 180 M32 180 C11.74 178.41, 0.89 170.83, 0 148 M32 180 C10.91 179.58, -0.91 170.27, 0 148 M0 148 C-2.82 112.64, -2.57 73.65, 0 32 M0 148 C-0.37 103.1, 0.42 56.92, 0 32 M0 32 C-0.66 11.19, 11.24 1.92, 32 0 M0 32 C1.85 11.58, 11.47 0.05, 32 0" stroke="#235fa1" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(97.665 493) rotate(0 149.835 20.125)">
+<text x="149.835" y="29.576" font-family="sans-serif" font-size="35px" fill="#235fa1" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Voice or agent host</text>
+</g>
+<g transform="translate(132.646 551) rotate(0 114.854 14.950)">
+<text x="114.854" y="21.971" font-family="sans-serif" font-size="26px" fill="#182d46" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">“Check my delivery”</text>
+</g>
+<g stroke-linecap="round" transform="translate(535 450) rotate(0 181.5 90)">
+<path d="M32 0 C117.27 0.53, 206.27 2.98, 331 0 C350.99 0.99, 361.49 14.14, 363 32 C362.47 78.93, 362.47 124.42, 363 148 C365.55 169.16, 350.35 182.21, 331 180 C249.49 181.24, 161.28 182.15, 32 180 C11.59 177.67, 1.78 169.24, 0 148 C-1.62 108.44, 0.63 63.89, 0 32 C1.65 10.51, 11.09 -0.83, 32 0" stroke="none" stroke-width="0" fill="#f4edff"/>
+<path d="M32 0 C92.28 -1.01, 153.58 -0.53, 331 0 M32 0 C126.15 1.39, 221.04 0.53, 331 0 M331 0 C351.13 0.66, 361.27 11.96, 363 32 M331 0 C352.1 0.81, 364.19 8.63, 363 32 M363 32 C364.38 65, 364.04 99.63, 363 148 M363 32 C362.31 69.63, 363.8 105.23, 363 148 M363 148 C363.75 170.04, 351.1 181.69, 331 180 M363 148 C362.54 167.6, 350.8 181.93, 331 180 M331 180 C269.83 179.89, 210.53 178.35, 32 180 M331 180 C249.52 178.68, 167.11 178.19, 32 180 M32 180 C11.54 180.58, -1.24 169.24, 0 148 M32 180 C10.72 180.67, -1.4 170.01, 0 148 M0 148 C-1.47 112.4, -0.51 76.55, 0 32 M0 148 C-0.07 116.86, 0.79 87.04, 0 32 M0 32 C-0.58 10.94, 10.18 1.68, 32 0 M0 32 C-1.86 8.97, 10.11 -1.85, 32 0" stroke="#694699" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(595.871 493) rotate(0 120.629 20.125)">
+<text x="120.629" y="29.576" font-family="sans-serif" font-size="35px" fill="#694699" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">r0bin connector</text>
+</g>
+<g transform="translate(586.430 551) rotate(0 130.070 14.950)">
+<text x="130.070" y="21.971" font-family="sans-serif" font-size="26px" fill="#182d46" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Routes calls to plugins</text>
+</g>
+<g stroke-linecap="round">
+<g transform="translate(444.5 519) rotate(0 38.5 0)">
+<path d="M0 0 C16.52 0.55, 32.04 -1.04, 77 0 M0 0 C21.59 -0.07, 44.35 0.81, 77 0" stroke="#235fa1" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(444.5 519) rotate(0 38.5 0)">
+<path d="M53.62 8.85 C59.35 7.22, 64.01 3.83, 77 0 M53.62 8.85 C59.97 5.81, 67.48 4.18, 77 0" stroke="#235fa1" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(444.5 519) rotate(0 38.5 0)">
+<path d="M53.4 -8.25 C59.04 -6.42, 63.75 -6.34, 77 0 M53.4 -8.25 C59.77 -6.42, 67.34 -3.19, 77 0" stroke="#235fa1" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round">
+<g transform="translate(521.5 563) rotate(0 -38.5 0)">
+<path d="M0 0 C-16.96 0.88, -31.7 -0.13, -77 0 M0 0 C-27.02 -0.53, -52.15 -1.63, -77 0" stroke="#235fa1" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(521.5 563) rotate(0 -38.5 0)">
+<path d="M-53.84 -9.4 C-59.97 -7.12, -63.8 -6.23, -77 0 M-53.84 -9.4 C-62.45 -6.22, -69.25 -4.12, -77 0" stroke="#235fa1" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(521.5 563) rotate(0 -38.5 0)">
+<path d="M-53.21 7.69 C-59.32 6.51, -63.28 3.94, -77 0 M-53.21 7.69 C-62.19 5.04, -69.19 1.33, -77 0" stroke="#235fa1" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round">
+<g transform="translate(911 540) rotate(0 24.5 0)">
+<path d="M0 0 C10.11 0.02, 18.94 -0.19, 49 0 M0 0 C19.77 -0.67, 38.85 -0.21, 49 0" stroke="#485d76" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round">
+<g transform="translate(960 305) rotate(0 0 235)">
+<path d="M0 0 C1.14 95.54, 2.37 190.93, 0 470 M0 0 C-1.91 118.52, -2.1 237.45, 0 470" stroke="#485d76" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round">
+<g transform="translate(960.5 305) rotate(0 29.5 0)">
+<path d="M0 0 C11.76 0.72, 23.38 1.46, 59 0 M0 0 C17.9 0.54, 35.87 -0.51, 59 0" stroke="#485d76" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(960.5 305) rotate(0 29.5 0)">
+<path d="M35.46 8.4 C39.95 7.39, 44.38 6.42, 59 0 M35.46 8.4 C42.42 6.59, 49.47 2.96, 59 0" stroke="#485d76" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(960.5 305) rotate(0 29.5 0)">
+<path d="M35.56 -8.7 C40.18 -6.24, 44.59 -3.74, 59 0 M35.56 -8.7 C42.52 -5.24, 49.54 -3.61, 59 0" stroke="#485d76" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round">
+<g transform="translate(960.5 540) rotate(0 29.5 0)">
+<path d="M0 0 C13.49 1.09, 22.04 -1.59, 59 0 M0 0 C20.7 -0.48, 42.21 0.5, 59 0" stroke="#07564e" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(960.5 540) rotate(0 29.5 0)">
+<path d="M35.58 8.74 C41.77 7.9, 43.1 3.45, 59 0 M35.58 8.74 C43.4 5.28, 51.96 3.07, 59 0" stroke="#07564e" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(960.5 540) rotate(0 29.5 0)">
+<path d="M35.44 -8.36 C41.8 -5.73, 43.16 -6.71, 59 0 M35.44 -8.36 C43.19 -5.6, 51.8 -1.59, 59 0" stroke="#07564e" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round">
+<g transform="translate(960.5 775) rotate(0 29.5 0)">
+<path d="M0 0 C11.21 1.46, 24.7 -0.64, 59 0 M0 0 C13.71 0.51, 24.95 -0.5, 59 0" stroke="#485d76" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(960.5 775) rotate(0 29.5 0)">
+<path d="M35.47 8.44 C39.41 7.91, 45.7 4.1, 59 0 M35.47 8.44 C41.35 7.24, 44.8 4.38, 59 0" stroke="#485d76" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(960.5 775) rotate(0 29.5 0)">
+<path d="M35.55 -8.67 C39.6 -5.72, 45.87 -6.05, 59 0 M35.55 -8.67 C41.48 -6.1, 44.91 -5.21, 59 0" stroke="#485d76" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round" transform="translate(1034 235) rotate(0 249.5 70)">
+<path d="M32 0 C156.66 2.13, 284.6 2.48, 467 0 C487.84 3.01, 502.2 11.03, 499 32 C498.46 47.66, 494.29 68.56, 499 108 C498.75 127.3, 486.37 143.47, 467 140 C369.25 140.37, 269.87 139.78, 32 140 C9.72 138.86, -1.82 131.72, 0 108 C-2.13 87, -0.6 58.86, 0 32 C-3.43 9.1, 9.58 -2.49, 32 0" stroke="none" stroke-width="0" fill="#f4f7fa"/>
+<path d="M32 0 C120.88 -1.39, 208.48 -2.16, 467 0 M32 0 C152.01 -0.81, 272.15 -0.3, 467 0 M467 0 C488.74 -1.62, 499.42 10.26, 499 32 M467 0 C487.81 1.1, 496.77 11.27, 499 32 M499 32 C497.64 57.03, 500.62 79.39, 499 108 M499 32 C497.76 55.46, 497.63 78.36, 499 108 M499 108 C500.68 130.37, 486.44 138.03, 467 140 M499 108 C501.02 128.25, 490.44 139.66, 467 140 M467 140 C377.85 138.19, 288.32 139.51, 32 140 M467 140 C331.35 141.57, 196.21 141.1, 32 140 M32 140 C9.57 138.46, -1.66 130.59, 0 108 M32 140 C8.56 141.23, -1.5 129.15, 0 108 M0 108 C0.08 86.33, 0.76 66.37, 0 32 M0 108 C0.56 89.85, -0.38 71.01, 0 32 M0 32 C-0.32 10.13, 9.33 0.87, 32 0 M0 32 C-1.93 11.01, 8.66 1.02, 32 0" stroke="#485d76" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(1170.681 258) rotate(0 112.819 20.125)">
+<text x="112.819" y="29.576" font-family="sans-serif" font-size="35px" fill="#485d76" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Personal MCP</text>
+</g>
+<g transform="translate(1164.291 316) rotate(0 119.209 14.950)">
+<text x="119.209" y="21.971" font-family="sans-serif" font-size="26px" fill="#182d46" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Example · reminders</text>
+</g>
+<g stroke-linecap="round" transform="translate(1034 412) rotate(0 249.5 128)">
+<path d="M32 0 C150.2 -2.58, 266.4 -3.74, 467 0 C487.37 -0.7, 499.29 7.94, 499 32 C499.58 82.29, 499.92 142.7, 499 224 C497.19 244.9, 484.94 252.66, 467 256 C307.48 251.14, 144.67 252.39, 32 256 C9.16 253.78, -2.19 243.43, 0 224 C1.97 164.92, 1.85 109.57, 0 32 C0.8 10.83, 13.45 -2.99, 32 0" stroke="none" stroke-width="0" fill="#07564e"/>
+<path d="M32 0 C119.56 1.12, 208.72 1.24, 467 0 M32 0 C138.18 0.4, 243.55 -0.07, 467 0 M467 0 C489.23 0.89, 498.06 12.55, 499 32 M467 0 C490.02 0.73, 498.97 8.84, 499 32 M499 32 C495.88 92.23, 496.64 154.1, 499 224 M499 32 C498.85 105.2, 498.43 179.67, 499 224 M499 224 C499.76 246.07, 489.84 257.34, 467 256 M499 224 C497.16 246.28, 488.31 254.07, 467 256 M467 256 C341.75 256.6, 218.06 256.6, 32 256 M467 256 C379.05 258.05, 289.83 258.34, 32 256 M32 256 C9.37 256.63, 0.21 245, 0 224 M32 256 C8.37 253.71, -1.99 244.89, 0 224 M0 224 C1.09 175.7, -1.51 124.48, 0 32 M0 224 C1.06 165.28, 0.18 104.47, 0 32 M0 32 C-0.24 9.88, 12.28 0.62, 32 0 M0 32 C-1.03 8.4, 11.91 -0.88, 32 0" stroke="#07564e" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(1202.030 441) rotate(0 81.970 14.375)">
+<text x="81.970" y="21.125" font-family="sans-serif" font-size="25px" fill="#d4f6ea" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">This repository</text>
+</g>
+<g transform="translate(1108.945 488) rotate(0 175.055 24.150)">
+<text x="175.055" y="35.491" font-family="sans-serif" font-size="42px" fill="#ffde88" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Browser loop MCP</text>
+</g>
+<g transform="translate(1094.895 561) rotate(0 189.105 15.525)">
+<text x="189.105" y="22.816" font-family="sans-serif" font-size="27px" fill="#ffffff" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Learn · Run · Continue · Reflect</text>
+</g>
+<g transform="translate(1121.773 608) rotate(0 162.227 14.950)">
+<text x="162.227" y="21.971" font-family="sans-serif" font-size="26px" fill="#ffffff" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">SQLite recipes + repair gate</text>
+</g>
+<g stroke-linecap="round" transform="translate(1034 705) rotate(0 249.5 70)">
+<path d="M32 0 C191.34 0.17, 350.86 0.17, 467 0 C491.4 0.32, 501.64 9.99, 499 32 C502.16 53.44, 500.42 73.95, 499 108 C499.39 131.57, 484.95 137.29, 467 140 C316.87 136.62, 166.78 137.26, 32 140 C8.23 138.38, -0.39 132.27, 0 108 C1.25 85.63, 0.77 65.92, 0 32 C-1.74 13.73, 12.69 3.38, 32 0" stroke="none" stroke-width="0" fill="#f4f7fa"/>
+<path d="M32 0 C120.09 -1.16, 209.79 0.44, 467 0 M32 0 C172.44 2.08, 312.92 1.65, 467 0 M467 0 C490.03 -0.25, 497.14 9.7, 499 32 M467 0 C487.57 -1.43, 499.56 12.46, 499 32 M499 32 C501.19 56.69, 499.61 80.86, 499 108 M499 32 C498.58 60.78, 500.35 90.58, 499 108 M499 108 C498.22 128.24, 487.51 141.51, 467 140 M499 108 C498.41 130.61, 487.83 141.53, 467 140 M467 140 C340.26 138.61, 214.25 137.77, 32 140 M467 140 C370.54 139.1, 273.89 139.32, 32 140 M32 140 C10.39 141.57, -2 127.68, 0 108 M32 140 C9.6 137.99, 0.27 128.45, 0 108 M0 108 C-0.15 88.6, 1.1 73.27, 0 32 M0 108 C-0.82 84.57, -1.61 62.05, 0 32 M0 32 C-0.11 9.47, 11.85 0.22, 32 0 M0 32 C-1.07 11.72, 11.19 0.55, 32 0" stroke="#485d76" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(1194.018 728) rotate(0 89.482 20.125)">
+<text x="89.482" y="29.576" font-family="sans-serif" font-size="35px" fill="#485d76" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Agent MCP</text>
+</g>
+<g transform="translate(1171.508 786) rotate(0 111.992 14.950)">
+<text x="111.992" y="21.971" font-family="sans-serif" font-size="26px" fill="#182d46" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Example · research</text>
+</g>
+</svg>

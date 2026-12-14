@@ -1,24 +1,60 @@
 # r0bin browser loop
 
-**Partly functional hackathon prototype.** This standalone stdio MCP server extracts the learning loop from a NAS browser harness. An agent teaches it a short workflow. When a site changes, the agent can demonstrate one corrected step in the paused browser. The server verifies the result and tests the change before making it the default on the built-in fixture.
+**Teach a browser chore once. When the site changes, show it the one step that moved.**
 
-## Try the delivery chore
+This repository contains one standalone [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) plugin from **r0bin**, a plugin manager where personal and agent capabilities ship as MCP plugins.
 
-Use Node.js 24.2+ and npm. Run these commands from the repository root.
+> Most people put MCP inside the harness. r0bin puts the harness inside MCP.
+
+A voice or agent host hears “Check my delivery.” The r0bin connector routes the tool call to this browser plugin. The plugin owns the browser session, saved recipes, verification and repair decisions. Another host can use the same tools over stdio without implementing that loop itself.
+
+![A voice or agent host calls the r0bin connector, which routes to personal, browser and agent MCP plugins. This repository contains the browser plugin.](docs/diagrams/r0bin-system.png)
+
+[Edit in Excalidraw](docs/diagrams/r0bin-system.excalidraw) · [SVG](docs/diagrams/r0bin-system.svg) · [PNG](docs/diagrams/r0bin-system.png)
+
+**Status · Partly functional.** The local demo runs end to end. The public server works independently of the connector. Use synthetic data only. [See limitations](#honest-status).
+
+## Quick start
+
+Use Node.js 24.2+ and npm. Run from the repository root.
 
 ```sh
 npm ci
-npm test
 npx playwright install chromium
+npm test
 npm run demo
 npm run bench
 ```
 
-If Chrome is already installed, you can skip the browser download and run `BROWSER_CHANNEL=chrome npm run demo` and `BROWSER_CHANNEL=chrome npm run bench`. Unit tests and the MCP tool discovery test need no browser.
+No cloud account, model, r0bin installation or environment variables are needed. With Chrome already installed, skip the download and set `BROWSER_CHANNEL=chrome` for the demo and benchmark.
 
-The demo opens a synthetic shop, follows **View delivery**, and learns the result. The shop then renames the link **Review delivery**. Watch the runner pause, accept a demonstrated correction, and promote revision 2 after two trials. The browser must show exactly one **Submit** button and leave it untouched.
+The demo launches a real MCP client and server, local Chromium and a synthetic shop. A scripted client teaches the browser to follow **View delivery**. The shop renames it **Review delivery**. The first replay pauses. The client demonstrates the new link, and the plugin checks the outcome in the same session. Watch for **Verified revision 2 without help**. The last visible control is **Submit**. The demo leaves it untouched.
 
-Both scripts launch the real server through stdio with local Chromium and an in-memory database. The shop is served by Playwright request interception. No shop account, model, or remote browser is needed. The scripted client supplies the correction.
+## What improves?
+
+The plugin changes a **versioned recipe**. The model can suggest a fix, but only an observed action that still satisfies the original expectation can become a candidate. A lesson alone cannot change what runs next.
+
+![Learn a recipe, replay it, pause on drift, demonstrate a correction and verify the remaining steps.](docs/diagrams/core-02-learning.svg)
+
+1. **Learn.** Demonstrate a workflow, then save its steps, typed parameter names and expected results. Learning checks the final state on the current page.
+2. **Run.** Replay the latest revision. Match each control by accessible role and exact name. Missing or ambiguous matches pause before input. An uncertain outcome after input ends the run as `indeterminate`. Inspect before retrying.
+3. **Continue.** Demonstrate a replacement in the paused session. The plugin compares it with the successful live call, rechecks the original expectation and verifies the rest of the recipe.
+4. **Reflect.** Save a short lesson for the site. The next agent can read it alongside available actions.
+
+### The repair gate
+
+![A verified correction goes through a fresh replay and two explicit trials before promotion.](docs/diagrams/self-improvement.svg)
+
+On the synthetic shop, a **fresh dry run** checks the candidate from the original start. The delivery chore must reach exactly one visible Submit button. The fixture blocks button activation. The previous revision stays active through **two consecutive clean trials** selected with `trial: true`. A failed trial retires the candidate. On other sites the gate returns `held` and discards the change without automatic replay.
+
+## Inside the plugin
+
+![The standalone server selects Notte or local Chromium and saves recipes and lessons in SQLite.](docs/diagrams/core-01-browser.svg)
+
+- **Browser selection.** [The provider](src/browser.mjs) probes Notte first when configured. Without a key, or if cloud startup fails, it uses local Chromium. A mid-task disconnect never triggers automatic replay.
+- **Recipe store.** [SQLite](src/action-store.mjs) keeps immutable recipe revisions by site, lessons and login profiles. Stale writes fail. Pending repairs, probation candidates and the last 100 run summaries live in memory.
+- **Login profiles.** [The simulator](src/login-profile.mjs) remembers ordered prompt labels. Reflect with `prompts` set to `["device_prompt", "sms_prompt"]`, then pass `observed` labels to `browser_actions`. The first matching branch suggests a notice. No match requests human help.
+- **Phone approvals.** In the wider NAS harness, a person can review a sensitive action on their phone before execution. This standalone plugin has no phone bridge or approval enforcement. The repair gate checks recipe reliability and grants no permission to act.
 
 ## Run as an MCP server
 
@@ -46,13 +82,7 @@ One server process owns one browser session. Calls are serialized. Runs return a
 | `LOOP_DB` | SQLite file, default `recipes.sqlite` in the working directory. Use `:memory:` for a disposable run. |
 | `BROWSER_ORIGIN` | Optional exact HTTPS origin of a trusted, disposable test site, without a trailing slash. Defaults to the synthetic shop. |
 
-![MCP client, browser loop, Notte and local Chromium, and SQLite storage](docs/diagrams/core-01-browser.svg)
-
-The provider probe happens before the first task. If cloud startup fails, the server falls back to local Chromium and reports the backend in `browser_open`. A disconnect during a task never causes automatic replay.
-
-## Teach, run and repair
-
-![A missing control pauses execution for a live fix, verification and reflection](docs/diagrams/core-02-learning.svg)
+## MCP tool reference
 
 | Tool | What to do |
 | --- | --- |
@@ -69,27 +99,19 @@ The provider probe happens before the first task. If cloud startup fails, the se
 
 A recipe contains a name, label, typed parameter declarations, up to 20 steps and a final expectation. Each step uses one of `navigate`, `follow`, `click`, `fill`, `select` or `press`. Controls match by exact accessible role and name, optionally scoped to a named region. Expectations check a path, a unique visible control, or both. See [the sample recipe](demo/shop.mjs) and [the MCP calls](demo/client.mjs).
 
-### What changes after a repair?
-
-![A corrected step resumes the task, then a candidate must pass a fresh replay and two clean trials](docs/diagrams/self-improvement.svg)
-
-- A missing control pauses **before** input. An uncertain result after dispatch ends the run as `indeterminate`. Inspect the effect before trying again.
-- After the remainder and final outcome verify, the server replays the candidate in a fresh fixture context. The shop permits navigation and link interactions only. The delivery recipe ends at the visible Submit button.
-- Two consecutive clean, explicitly selected trials promote the candidate. A failed trial retires it. SQLite preserves earlier revisions and rejects stale writes. On other origins the gate returns `held` and discards the proposed change without automatic replay.
-- SQLite stores recipes, notes and advisory login profile revisions. In-memory candidates, the current pause and up to 100 recent run summaries disappear on restart.
-
-### Login profile experiment
-
-Pass `prompts` such as `["device_prompt", "sms_prompt"]` to reflection. Then call `browser_actions` with `observed` prompt labels. The first matching branch suggests a notice. An unknown combination asks for help. These are simulation labels only. No sign-in, message delivery, profile probation or rollback is implemented.
-
 ## What the benchmark measures
 
 [The bench adapter](demo/adapter.mjs) probes a connected MCP client, exposes its browser tools under the `browser__` prefix and reports the selected backend. [The scorecard](demo/bench.mjs) scores ten fresh contexts on the changed shop before repair and ten after promotion. It counts each run once. Only first-try completions count as hits. Handoffs are misses. The separate repair, dry run and trials are excluded. This deterministic fixture tests control drift and recovery. It does not measure general web performance or run an external benchmark suite.
 
-## Limits
+## Honest status
 
-Use synthetic data only. This extraction omits the NAS network isolation, approvals, streaming viewer and external tracing. Request filtering alone cannot isolate the browser from the network. A GET or click can have side effects. Never use real accounts or payment flows. Labels, lessons and paths persist as supplied, and snapshots can contain page data. Keep the database private.
+| Area | Current scope |
+| --- | --- |
+| Local demo | Verified end to end in Chrome. The scripted client supplies the fix. The synthetic benchmark measures one renamed link. |
+| Cloud | Provider selection has mock coverage. Live Notte connectivity and third-party sites remain unverified. |
+| Login and approval | Prompt simulation only. No sign-in, phone delivery, approval bridge or automated rollback. |
+| Deployment | One session per process. No NAS isolation, streaming viewer or external tracing. |
 
-Local Chrome and the synthetic shop have been exercised end to end. Cloud selection has mock coverage only. Live Notte connectivity, third-party sites and production NAS deployment remain unverified.
+Use disposable test sites only. Request filtering alone cannot isolate a browser from the network. A GET or click can have side effects. Keep real accounts and payments out of the demo. Labels, paths and lessons persist as supplied. Snapshots can include page data. Keep the database private.
 
 [MIT license](LICENSE)
