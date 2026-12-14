@@ -1,0 +1,172 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<!-- svg-source:excalidraw -->
+<metadata/>
+<defs/>
+<rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+<g stroke-linecap="round" transform="translate(0 0) rotate(0 800 450)">
+<path d="M0 0 L1600 0 L1600 900 L0 900" stroke="none" stroke-width="0" fill="#ffffff"/>
+<path d="M0 0 C326.63 0, 653.26 0, 1600 0 M0 0 C605.28 0, 1210.55 0, 1600 0 M1600 0 C1600 353.73, 1600 707.46, 1600 900 M1600 0 C1600 188.66, 1600 377.32, 1600 900 M1600 900 C1096.16 900, 592.32 900, 0 900 M1600 900 C1090.69 900, 581.39 900, 0 900 M0 900 C0 617.36, 0 334.72, 0 0 M0 900 C0 627.53, 0 355.06, 0 0" stroke="transparent" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(66 47) rotate(0 415.638 33.75)">
+<text x="0" y="47.574" font-family="sans-serif" font-size="54px" fill="#182d46" text-anchor="start" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Fix one step. Reuse the repair.</text>
+</g>
+<g transform="translate(1351.935 62) rotate(0 78.065 16.25)">
+<text x="78.065" y="22.906" font-family="sans-serif" font-size="26px" fill="#485d76" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Core  2 / 2</text>
+</g>
+<g transform="translate(69 130) rotate(0 231.984 16.875)">
+<text x="0" y="23.787" font-family="sans-serif" font-size="27px" fill="#087463" text-anchor="start" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Learned actions   ·   Fixture repair gate</text>
+</g>
+<g stroke-linecap="round">
+<g transform="translate(70 185) rotate(0 730 0)">
+<path d="M0 0 C298.36 -3.13, 598.02 -2.3, 1460 0 M0 0 C294.49 -3.98, 588.86 -3.48, 1460 0" stroke="#d5e1e8" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round" transform="translate(70 255) rotate(0 193 82.5)">
+<path d="M32 0 C133.84 -1.63, 241.52 -0.73, 354 0 C377.47 0.09, 382.83 11.01, 386 32 C386.77 75.03, 386.87 112.49, 386 133 C383.27 152.57, 376.28 163.05, 354 165 C281.17 162.82, 203.85 163.7, 32 165 C7.11 168.41, -1.11 155.87, 0 133 C-1.56 105.4, 1.85 87.8, 0 32 C-0.47 10, 13.23 2.39, 32 0" stroke="none" stroke-width="0" fill="#eaf4ff"/>
+<path d="M32 0 C98.59 -0.66, 164.09 -1.59, 354 0 M32 0 C114.54 -0.88, 197.38 -1.39, 354 0 M354 0 C374 0.78, 385.42 10.28, 386 32 M354 0 C374.39 -2.17, 386.35 12.21, 386 32 M386 32 C386.75 69.18, 384.75 102.46, 386 133 M386 32 C384.48 66.03, 385.68 98.77, 386 133 M386 133 C387.38 152.64, 377.31 165.12, 354 165 M386 133 C386.9 155.08, 375.18 163.34, 354 165 M354 165 C272.57 163.76, 191.87 164.57, 32 165 M354 165 C288.31 164.91, 221.65 165.94, 32 165 M32 165 C10 166.9, 1.75 153.49, 0 133 M32 165 C9.22 165.16, -0.71 152.94, 0 133 M0 133 C0.14 110.77, -1.18 87.37, 0 32 M0 133 C1.33 107.6, 0.66 84.32, 0 32 M0 32 C0.04 8.98, 9.74 -0.27, 32 0 M0 32 C0.73 11.11, 8.48 1.35, 32 0" stroke="#235fa1" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(206.090 284) rotate(0 56.910 26.25)">
+<text x="56.910" y="37.002" font-family="sans-serif" font-size="42px" fill="#235fa1" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Learn</text>
+</g>
+<g transform="translate(156.230 353.5) rotate(0 106.770 18.75)">
+<text x="106.770" y="26.43" font-family="sans-serif" font-size="30px" fill="#182d46" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Save revision 1</text>
+</g>
+<g stroke-linecap="round">
+<g transform="translate(470.5 337) rotate(0 57 0)">
+<path d="M0 0 C21.5 1.04, 47.09 1.45, 114 0 M0 0 C25.63 -1.01, 51.85 0.32, 114 0" stroke="#485d76" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(470.5 337) rotate(0 57 0)">
+<path d="M90.5 8.52 C93.53 7.04, 100.56 5.7, 114 0 M90.5 8.52 C95.73 5.72, 101.58 5.13, 114 0" stroke="#485d76" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(470.5 337) rotate(0 57 0)">
+<path d="M90.52 -8.58 C93.39 -6.56, 100.42 -4.39, 114 0 M90.52 -8.58 C95.78 -7.53, 101.63 -4.27, 114 0" stroke="#485d76" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round" transform="translate(600 255) rotate(0 200 82.5)">
+<path d="M32 0 C154.59 -2.78, 273.49 0.28, 368 0 C386.05 2.34, 400.15 14.08, 400 32 C399.2 61.45, 400.51 96.62, 400 133 C397.59 154.7, 385.97 163.56, 368 165 C268.86 169.01, 173.76 168.25, 32 165 C13.56 164.57, 3.2 152.55, 0 133 C3.86 108.86, 2.67 92.43, 0 32 C0.38 12.32, 11.18 1.73, 32 0" stroke="none" stroke-width="0" fill="#07564e"/>
+<path d="M32 0 C100.8 -1.66, 169.14 -0.99, 368 0 M32 0 C126.07 0.01, 221.02 -0.43, 368 0 M368 0 C388.65 1.46, 400.28 12, 400 32 M368 0 C388.27 -1.14, 401.74 10.5, 400 32 M400 32 C399.66 69.26, 401.39 105.7, 400 133 M400 32 C399.02 68.6, 399.17 107.68, 400 133 M400 133 C400.16 153.57, 387.84 166.85, 368 165 M400 133 C401.89 156.26, 387.87 164.27, 368 165 M368 165 C269.55 166.32, 169.84 165.68, 32 165 M368 165 C280.39 165.9, 192.73 166.02, 32 165 M32 165 C12.41 164.45, 1.58 154.04, 0 133 M32 165 C12.04 163.55, 0.17 152.59, 0 133 M0 133 C-0.91 110.24, 0.06 89.5, 0 32 M0 133 C-0.44 105.2, 0.98 78.33, 0 32 M0 32 C0.15 12.65, 11 -0.59, 32 0 M0 32 C-1.14 9.16, 9.74 -1.18, 32 0" stroke="#07564e" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(764.027 284) rotate(0 35.973 26.25)">
+<text x="35.973" y="37.002" font-family="sans-serif" font-size="42px" fill="#ffdf8c" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Run</text>
+</g>
+<g transform="translate(679.520 353.5) rotate(0 120.480 18.75)">
+<text x="120.480" y="26.43" font-family="sans-serif" font-size="30px" fill="#ffffff" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Check each step</text>
+</g>
+<g stroke-linecap="round">
+<g transform="translate(1016.5 337) rotate(0 56 0)">
+<path d="M0 0 C24 0.98, 44.94 -0.28, 112 0 M0 0 C27.85 1.2, 55.2 0.6, 112 0" stroke="#ad481e" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(1016.5 337) rotate(0 56 0)">
+<path d="M88.6 8.81 C94.35 7.79, 97.08 4.72, 112 0 M88.6 8.81 C94.37 7.5, 99.69 4.71, 112 0" stroke="#ad481e" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(1016.5 337) rotate(0 56 0)">
+<path d="M88.41 -8.29 C94.32 -5.8, 97.1 -5.35, 112 0 M88.41 -8.29 C94.34 -5.35, 99.71 -3.89, 112 0" stroke="#ad481e" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round" transform="translate(1145 255) rotate(0 192.5 82.5)">
+<path d="M32 0 C95.62 0.97, 160.83 -3.63, 353 0 C372.82 -2.61, 388.47 9.96, 385 32 C386.2 55.06, 381.52 87.95, 385 133 C382.91 156.84, 373.86 164.07, 353 165 C240.99 167.06, 126.78 164.6, 32 165 C12.82 167.93, 0.32 156.42, 0 133 C2.09 92.12, 3.49 49.45, 0 32 C1.22 7.43, 9.14 1.06, 32 0" stroke="none" stroke-width="0" fill="#fff0df"/>
+<path d="M32 0 C97.07 1.88, 165.03 1.41, 353 0 M32 0 C129.39 0.89, 226.94 0.49, 353 0 M353 0 C374.29 -1.85, 386.14 9.72, 385 32 M353 0 C373.15 -0.1, 383.53 8.8, 385 32 M385 32 C385.56 69.34, 387 104.95, 385 133 M385 32 C384.56 52.96, 385.66 74.19, 385 133 M385 133 C383.93 154.51, 373.38 164.59, 353 165 M385 133 C383.28 152.84, 376.17 165.21, 353 165 M353 165 C246.14 164.32, 135.94 164.96, 32 165 M353 165 C251.12 163.73, 150.1 162.94, 32 165 M32 165 C10.82 166.01, 1.41 154.58, 0 133 M32 165 C10.26 166.53, 1.05 152.24, 0 133 M0 133 C0.02 93.52, -0.73 55.22, 0 32 M0 133 C-0.2 102.81, -0.7 72.33, 0 32 M0 32 C0.25 12.33, 12.26 -0.92, 32 0 M0 32 C1.59 11.82, 11 0.88, 32 0" stroke="#ad481e" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(1209.664 287.75) rotate(0 127.836 22.5)">
+<text x="127.836" y="31.716" font-family="sans-serif" font-size="36px" fill="#ad481e" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Control missing</text>
+</g>
+<g transform="translate(1196.950 349.75) rotate(0 140.550 18.75)">
+<text x="140.550" y="26.43" font-family="sans-serif" font-size="30px" fill="#182d46" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Pause before input</text>
+</g>
+<g stroke-linecap="round">
+<g transform="translate(1337 436.5) rotate(0 0 57.5)">
+<path d="M0 0 C0.31 25.08, 1.96 45.82, 0 115 M0 0 C-1.04 31.72, -0.59 62.48, 0 115" stroke="#ad481e" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(1337 436.5) rotate(0 0 57.5)">
+<path d="M-8.81 91.6 C-7.03 97.79, -3.57 99.69, 0 115 M-8.81 91.6 C-6.58 98.48, -3.73 104.32, 0 115" stroke="#ad481e" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(1337 436.5) rotate(0 0 57.5)">
+<path d="M8.29 91.42 C6.55 97.72, 6.49 99.65, 0 115 M8.29 91.42 C5.87 98.2, 4.07 104.09, 0 115" stroke="#ad481e" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round" transform="translate(1145 568) rotate(0 192.5 82.5)">
+<path d="M32 0 C111.29 -0.24, 187.52 -2.57, 353 0 C374.6 -0.35, 384.59 13.04, 385 32 C384.62 68.87, 381.17 112.49, 385 133 C383.23 151.77, 376.75 164.57, 353 165 C287.99 165.15, 219.43 166.05, 32 165 C12.07 164.09, -2.56 153.09, 0 133 C-3.32 95.58, 0.68 54.08, 0 32 C2.07 9.75, 7.1 0.4, 32 0" stroke="none" stroke-width="0" fill="#e1f7ef"/>
+<path d="M32 0 C99.2 0.91, 164.3 -0.73, 353 0 M32 0 C136.95 1.78, 242.68 2.82, 353 0 M353 0 C374.94 -1.16, 383 11.44, 385 32 M353 0 C373.03 0.94, 384.93 11.7, 385 32 M385 32 C386.45 69.43, 383.62 108.2, 385 133 M385 32 C385.1 55.52, 385.15 81.11, 385 133 M385 133 C386.7 155.44, 373.91 166.33, 353 165 M385 133 C384.28 154.01, 374.86 166.14, 353 165 M353 165 C230.51 166.84, 111.01 166, 32 165 M353 165 C232.92 164.69, 114.62 164.38, 32 165 M32 165 C9.23 163.56, 1.24 155.12, 0 133 M32 165 C8.47 164.91, 1.93 156.5, 0 133 M0 133 C0.95 92.99, -1.51 57.35, 0 32 M0 133 C0.04 98.41, -0.38 64.33, 0 32 M0 32 C0.35 12, 9.52 -1.24, 32 0 M0 32 C-0.28 9.88, 12.26 -1.65, 32 0" stroke="#087463" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(1238.323 598.875) rotate(0 99.177 24.375)">
+<text x="99.177" y="34.359" font-family="sans-serif" font-size="39px" fill="#087463" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Repair live</text>
+</g>
+<g transform="translate(1241.935 664.625) rotate(0 95.565 18.75)">
+<text x="95.565" y="26.43" font-family="sans-serif" font-size="30px" fill="#182d46" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Same session</text>
+</g>
+<g stroke-linecap="round">
+<g transform="translate(1129.5 651) rotate(0 -56.5 0)">
+<path d="M0 0 C-24.56 -2.96, -46.5 0.45, -113 0 M0 0 C-33.28 0.79, -67.26 0.34, -113 0" stroke="#087463" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(1129.5 651) rotate(0 -56.5 0)">
+<path d="M-89.44 -8.37 C-95.56 -8.77, -99.06 -3.63, -113 0 M-89.44 -8.37 C-96.34 -5.66, -103.9 -3.64, -113 0" stroke="#087463" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(1129.5 651) rotate(0 -56.5 0)">
+<path d="M-89.58 8.73 C-95.67 4.8, -99.14 6.42, -113 0 M-89.58 8.73 C-96.34 6.38, -103.86 3.35, -113 0" stroke="#087463" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round" transform="translate(600 568) rotate(0 200 82.5)">
+<path d="M32 0 C126.08 -1.5, 217.58 -1.54, 368 0 C391.38 1.9, 402.91 8.92, 400 32 C398.05 62.48, 403.01 96.62, 400 133 C398.55 153.9, 387.44 165.08, 368 165 C276.79 163.22, 185.69 162.47, 32 165 C11.33 167.45, 1.75 156.96, 0 133 C2.11 99.05, 1.5 58.71, 0 32 C2.92 12.07, 12.25 -0.26, 32 0" stroke="none" stroke-width="0" fill="#e1f7ef"/>
+<path d="M32 0 C101.63 -2.83, 169.8 -2.83, 368 0 M32 0 C149.78 -0.46, 267.58 -0.75, 368 0 M368 0 C390.58 -0.48, 398.86 9.16, 400 32 M368 0 C387.91 1.97, 401.32 9.99, 400 32 M400 32 C398.34 69.51, 399.23 111.44, 400 133 M400 32 C398.62 60.08, 399.62 88.02, 400 133 M400 133 C400.47 152.37, 389.44 164.07, 368 165 M400 133 C400.27 155.19, 388.56 167.08, 368 165 M368 165 C293.59 164.87, 220.11 165.33, 32 165 M368 165 C291.89 165.64, 215.69 165.8, 32 165 M32 165 C11.64 165.11, 1.08 155.66, 0 133 M32 165 C11.29 163.29, -1.78 156.15, 0 133 M0 133 C-0.1 96.46, -0.28 59.47, 0 32 M0 133 C0.28 96.01, -0.07 58.34, 0 32 M0 32 C0.46 11.67, 10.78 -1.57, 32 0 M0 32 C-2.15 12.53, 8.92 0.42, 32 0" stroke="#087463" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(719.380 598.25) rotate(0 80.620 25)">
+<text x="80.620" y="35.240" font-family="sans-serif" font-size="40px" fill="#087463" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Continue</text>
+</g>
+<g transform="translate(689.615 665.25) rotate(0 110.385 18.75)">
+<text x="110.385" y="26.43" font-family="sans-serif" font-size="30px" fill="#182d46" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Verify the rest</text>
+</g>
+<g stroke-linecap="round">
+<g transform="translate(800 552.5) rotate(0 0 -57.5)">
+<path d="M0 0 C1.98 -25, -0.94 -47.01, 0 -115 M0 0 C0.3 -36.94, 0.66 -73.99, 0 -115" stroke="#087463" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(800 552.5) rotate(0 0 -57.5)">
+<path d="M8.78 -91.59 C8.65 -97.69, 3.91 -100.78, 0 -115 M8.78 -91.59 C6.16 -99.32, 3.72 -107.16, 0 -115" stroke="#087463" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(800 552.5) rotate(0 0 -57.5)">
+<path d="M-8.32 -91.43 C-4.92 -97.51, -6.12 -100.63, 0 -115 M-8.32 -91.43 C-5.49 -99.23, -2.48 -107.12, 0 -115" stroke="#087463" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g transform="translate(584.511 478) rotate(0 86.489 16.25)">
+<text x="86.489" y="22.906" font-family="sans-serif" font-size="26px" fill="#087463" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">after trials · v2</text>
+</g>
+<g stroke-linecap="round" transform="translate(70 568) rotate(0 193 82.5)">
+<path d="M32 0 C151.66 1.06, 276.66 2.6, 354 0 C374.21 2.91, 384.06 10.97, 386 32 C385.69 66.4, 388.57 100.58, 386 133 C386.75 156.57, 373.45 165.71, 354 165 C277.13 165.37, 199.92 163.76, 32 165 C10.39 168.04, 3.55 154.6, 0 133 C-1.89 101.58, 4.34 69.89, 0 32 C0.38 7.76, 11.5 -1.09, 32 0" stroke="none" stroke-width="0" fill="#f4edff"/>
+<path d="M32 0 C99.33 1.53, 165.18 0.78, 354 0 M32 0 C105.68 -0.02, 180.51 -0.26, 354 0 M354 0 C373.39 -1.62, 387.94 10.31, 386 32 M354 0 C376.06 -0.18, 387.91 9.01, 386 32 M386 32 C386.97 51.42, 385.51 73.1, 386 133 M386 32 C386.29 60.24, 385.49 88.06, 386 133 M386 133 C384.94 154.54, 377.11 164.24, 354 165 M386 133 C387.51 155.52, 374.07 165.94, 354 165 M354 165 C281.25 167.61, 211.1 166.93, 32 165 M354 165 C274.72 167.19, 195.44 167.27, 32 165 M32 165 C12.65 166.05, -1.14 154.34, 0 133 M32 165 C12.51 163.57, 0.47 155.72, 0 133 M0 133 C-1.44 95.8, -1.75 61.13, 0 32 M0 133 C0.58 97.56, 0.34 62.44, 0 32 M0 32 C0.59 11.26, 10.36 -1.97, 32 0 M0 32 C-2.19 11.25, 12.8 1.85, 32 0" stroke="#694699" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(191.240 598.25) rotate(0 71.760 25)">
+<text x="71.760" y="35.240" font-family="sans-serif" font-size="40px" fill="#694699" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Reflect</text>
+</g>
+<g transform="translate(149.750 665.25) rotate(0 113.250 18.75)">
+<text x="113.250" y="26.43" font-family="sans-serif" font-size="30px" fill="#182d46" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Edit the lesson</text>
+</g>
+<g stroke-linecap="round">
+<g transform="translate(584.5 651) rotate(0 -57 0)">
+<path d="M0 0 C-25.42 -0.36, -47.32 0.3, -114 0 M0 0 C-45.68 -0.3, -91.53 -0.59, -114 0" stroke="#694699" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(584.5 651) rotate(0 -57 0)">
+<path d="M-90.61 -8.84 C-97.33 -7.39, -100.46 -4.89, -114 0 M-90.61 -8.84 C-100.27 -5.16, -110.04 -1.92, -114 0" stroke="#694699" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(584.5 651) rotate(0 -57 0)">
+<path d="M-90.41 8.26 C-97.04 6.17, -100.21 5.12, -114 0 M-90.41 8.26 C-100.04 5.13, -109.89 1.56, -114 0" stroke="#694699" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g transform="translate(500.219 595) rotate(0 27.781 16.25)">
+<text x="27.781" y="22.906" font-family="sans-serif" font-size="26px" fill="#694699" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">done</text>
+</g>
+<g stroke-linecap="round">
+<g transform="translate(70 778) rotate(0 730 0)">
+<path d="M0 0 C303.38 3.82, 605.94 4.55, 1460 0 M0 0 C452.73 4.5, 905.18 4.4, 1460 0" stroke="#d5e1e8" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g transform="translate(387.654 810) rotate(0 412.346 19.375)">
+<text x="412.346" y="27.311" font-family="sans-serif" font-size="31px" fill="#ad481e" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Uncertain result after input? Inspect before retrying.</text>
+</g>
+</svg>

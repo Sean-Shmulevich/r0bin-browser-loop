@@ -1,0 +1,136 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<!-- svg-source:excalidraw -->
+<metadata/>
+<defs/>
+<rect x="0" y="0" width="1600" height="900" fill="#ffffff"/>
+<g stroke-linecap="round" transform="translate(0 0) rotate(0 800 450)">
+<path d="M0 0 L1600 0 L1600 900 L0 900" stroke="none" stroke-width="0" fill="#ffffff"/>
+<path d="M0 0 C322.33 0, 644.66 0, 1600 0 M0 0 C521.59 0, 1043.19 0, 1600 0 M1600 0 C1600 344.91, 1600 689.82, 1600 900 M1600 0 C1600 352.11, 1600 704.22, 1600 900 M1600 900 C1071.71 900, 543.42 900, 0 900 M1600 900 C1192.65 900, 785.3 900, 0 900 M0 900 C0 555.47, 0 210.94, 0 0 M0 900 C0 636.35, 0 372.71, 0 0" stroke="transparent" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(66 47) rotate(0 397.386 33.75)">
+<text x="0" y="47.574" font-family="sans-serif" font-size="54px" fill="#182d46" text-anchor="start" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">One browser, two ways to run</text>
+</g>
+<g transform="translate(1357.668 62) rotate(0 72.332 16.25)">
+<text x="72.332" y="22.906" font-family="sans-serif" font-size="26px" fill="#485d76" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Core  1 / 2</text>
+</g>
+<g transform="translate(69 130) rotate(0 340.213 16.875)">
+<text x="0" y="23.787" font-family="sans-serif" font-size="27px" fill="#087463" text-anchor="start" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">NAS browser loop   ·   Standalone MCP server</text>
+</g>
+<g stroke-linecap="round">
+<g transform="translate(70 185) rotate(0 730 0)">
+<path d="M0 0 C294.18 3.65, 589.85 4.81, 1460 0 M0 0 C510.41 0.32, 1020.34 0.63, 1460 0" stroke="#d5e1e8" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round" transform="translate(70 334) rotate(0 175 97.5)">
+<path d="M32 0 C137.43 1.1, 246.5 -0.34, 318 0 C340.7 3.46, 350.43 9, 350 32 C350.19 59.29, 349.58 93.9, 350 163 C348.79 183.09, 335.9 196.95, 318 195 C247.69 193.28, 173.94 192.4, 32 195 C11.96 198.19, -0.37 182.31, 0 163 C-0.74 112.21, 0.22 61.17, 0 32 C1.22 9.35, 8.51 -0.5, 32 0" stroke="none" stroke-width="0" fill="#eaf4ff"/>
+<path d="M32 0 C90.02 -2.74, 147.25 -3.13, 318 0 M32 0 C90.8 0.98, 149.26 0.06, 318 0 M318 0 C337.8 0.32, 351.84 9.09, 350 32 M318 0 C339.16 -2.01, 348.2 11.78, 350 32 M350 32 C347.7 69.14, 347.51 106.36, 350 163 M350 32 C348.98 57.48, 349.99 85.04, 350 163 M350 163 C351.36 182.57, 339.84 195.82, 318 195 M350 163 C349.04 184.31, 340.76 196.46, 318 195 M318 195 C236.48 194.33, 157.99 195.06, 32 195 M318 195 C218.86 192.49, 120.53 193.24, 32 195 M32 195 C10.34 196.8, -1.15 183.97, 0 163 M32 195 C9.31 196.48, 0.46 185.18, 0 163 M0 163 C-1.13 122.92, 0.69 83.01, 0 32 M0 163 C-0.09 117.49, 0.72 72.88, 0 32 M0 32 C-0.63 11.11, 9.55 1.84, 32 0 M0 32 C-0.92 12.24, 9.48 -0.59, 32 0" stroke="#235fa1" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(103.700 379.25) rotate(0 141.300 25)">
+<text x="141.300" y="35.240" font-family="sans-serif" font-size="40px" fill="#235fa1" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">MCP client</text>
+</g>
+<g transform="translate(181.685 446.25) rotate(0 63.315 18.75)">
+<text x="63.315" y="26.43" font-family="sans-serif" font-size="30px" fill="#182d46" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">via stdio</text>
+</g>
+<g stroke-linecap="round">
+<g transform="translate(437.5 431) rotate(0 49 0)">
+<path d="M0 0 C21.31 -0.3, 39.21 0.94, 98 0 M0 0 C37.19 0.03, 72.11 0.87, 98 0" stroke="#485d76" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(437.5 431) rotate(0 49 0)">
+<path d="M74.64 8.91 C80.91 6.77, 83.71 6.21, 98 0 M74.64 8.91 C84.05 5.19, 91.13 2.71, 98 0" stroke="#485d76" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(437.5 431) rotate(0 49 0)">
+<path d="M74.38 -8.19 C80.6 -6.87, 83.45 -3.97, 98 0 M74.38 -8.19 C83.8 -5.53, 90.99 -1.64, 98 0" stroke="#485d76" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round" transform="translate(552 302) rotate(0 222.5 130)">
+<path d="M32 0 C114.47 0.28, 191.52 1.1, 413 0 C437.48 -1.49, 441.56 12.08, 445 32 C444.24 100.74, 444.84 173.72, 445 228 C444.11 250.23, 433.79 262.46, 413 260 C293.38 264.29, 178.48 262.16, 32 260 C11.21 259.35, -3.26 251.18, 0 228 C-1.83 157.88, 1.71 85.22, 0 32 C2.07 11.67, 13.66 -1.16, 32 0" stroke="none" stroke-width="0" fill="#07564e"/>
+<path d="M32 0 C108.64 0.78, 185.15 1.87, 413 0 M32 0 C119.24 1.82, 206.75 1.14, 413 0 M413 0 C433.45 1, 443.7 10.82, 445 32 M413 0 C434.04 -0.97, 444.59 10.08, 445 32 M445 32 C446.61 88.62, 446.14 148.41, 445 228 M445 32 C444.91 78.48, 444.88 124.82, 445 228 M445 228 C445.13 248.5, 435.37 258.56, 413 260 M445 228 C445.03 250.49, 434.45 257.8, 413 260 M413 260 C289.71 257.6, 167.07 259.3, 32 260 M413 260 C337.09 258.5, 260.21 259.51, 32 260 M32 260 C8.75 259.36, -1.32 249.51, 0 228 M32 260 C12.13 259.86, 1.34 249.84, 0 228 M0 228 C2.6 168.57, 2.71 112.5, 0 32 M0 228 C0.2 154.66, 1.1 81.03, 0 32 M0 32 C-0.53 10.78, 10.81 1.52, 32 0 M0 32 C1.81 10.3, 10.74 1.48, 32 0" stroke="#07564e" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(635.833 357.25) rotate(0 138.667 28.75)">
+<text x="138.667" y="40.526" font-family="sans-serif" font-size="46px" fill="#ffdf8c" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">r0bin loop</text>
+</g>
+<g transform="translate(656.660 431.75) rotate(0 117.840 37.5)">
+<text x="117.840" y="26.43" font-family="sans-serif" font-size="30px" fill="#ffffff" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Typed actions</text>
+<text x="117.840" y="63.93" font-family="sans-serif" font-size="30px" fill="#ffffff" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Repair gate</text>
+</g>
+<g stroke-linecap="round">
+<g transform="translate(1012 431) rotate(0 30.5 0)">
+<path d="M0 0 C12.72 -0.03, 22.88 -0.46, 61 0 M0 0 C24.87 -1.45, 48.38 -0.53, 61 0" stroke="#235fa1" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round">
+<g transform="translate(1073 318) rotate(0 0 116)">
+<path d="M0 0 C0.24 47.47, 2.54 94.65, 0 232 M0 0 C-1.68 58.52, -2.05 117.81, 0 232" stroke="#235fa1" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round">
+<g transform="translate(1073.5 318) rotate(0 27 0)">
+<path d="M0 0 C10.75 0.71, 21.35 1.45, 54 0 M0 0 C16.36 0.57, 32.79 -0.47, 54 0" stroke="#235fa1" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(1073.5 318) rotate(0 27 0)">
+<path d="M30.46 8.42 C34.96 7.4, 39.38 6.43, 54 0 M30.46 8.42 C37.42 6.6, 44.48 2.96, 54 0" stroke="#235fa1" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(1073.5 318) rotate(0 27 0)">
+<path d="M30.56 -8.68 C35.18 -6.23, 39.58 -3.73, 54 0 M30.56 -8.68 C37.51 -5.23, 44.54 -3.6, 54 0" stroke="#235fa1" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round">
+<g transform="translate(1073.5 550) rotate(0 27 0)">
+<path d="M0 0 C12.47 1.07, 20.01 -1.61, 54 0 M0 0 C18.88 -0.45, 38.57 0.52, 54 0" stroke="#235fa1" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(1073.5 550) rotate(0 27 0)">
+<path d="M30.59 8.78 C36.79 7.94, 38.11 3.48, 54 0 M30.59 8.78 C38.41 5.3, 46.97 3.08, 54 0" stroke="#235fa1" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(1073.5 550) rotate(0 27 0)">
+<path d="M30.42 -8.32 C36.78 -5.69, 38.15 -6.68, 54 0 M30.42 -8.32 C38.18 -5.58, 46.8 -1.58, 54 0" stroke="#235fa1" stroke-width="2" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round" transform="translate(1144 231) rotate(0 193 87.5)">
+<path d="M32 0 C104.86 -1.12, 179.62 -4.97, 354 0 C372.59 -2.95, 382.97 12.06, 386 32 C381.69 73.95, 380.82 107.52, 386 143 C383.87 161.76, 376.25 178.35, 354 175 C254.3 171.43, 151.46 174.81, 32 175 C9.91 176.62, 0.7 165.75, 0 143 C3.29 104.59, 0.58 72.2, 0 32 C-0.05 8.52, 8.29 -2.32, 32 0" stroke="none" stroke-width="0" fill="#eaf4ff"/>
+<path d="M32 0 C96.86 2.41, 163.31 0.95, 354 0 M32 0 C103.27 -0.41, 172.82 -1.11, 354 0 M354 0 C375.58 0.2, 384.2 10.83, 386 32 M354 0 C377.14 -0.31, 384.58 10.55, 386 32 M386 32 C386.83 65.98, 383.87 102.51, 386 143 M386 32 C385.41 71.06, 386.05 109.62, 386 143 M386 143 C387.99 164.14, 376.31 174.6, 354 175 M386 143 C387.77 164.1, 376.62 176.73, 354 175 M354 175 C273.98 172.84, 195.33 174.32, 32 175 M354 175 C241.62 176.15, 130.76 176.07, 32 175 M32 175 C10.96 174.07, 0.38 163.46, 0 143 M32 175 C10.16 174.33, 1.73 164.23, 0 143 M0 143 C0.22 112.03, -0.67 82.97, 0 32 M0 143 C0.5 112.15, 1.53 80.4, 0 32 M0 32 C-0.35 10.21, 11.02 0.95, 32 0 M0 32 C0.84 10.35, 10.65 1.65, 32 0" stroke="#235fa1" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(1223.296 266.875) rotate(0 113.704 24.375)">
+<text x="113.704" y="34.359" font-family="sans-serif" font-size="39px" fill="#235fa1" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Notte cloud</text>
+</g>
+<g transform="translate(1201.760 332.625) rotate(0 135.240 18.75)">
+<text x="135.240" y="26.43" font-family="sans-serif" font-size="30px" fill="#182d46" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">First when enabled</text>
+</g>
+<g stroke-linecap="round" transform="translate(1144 462) rotate(0 193 87.5)">
+<path d="M32 0 C96.77 2.01, 166.24 1.11, 354 0 C372.13 0.54, 387.26 8.97, 386 32 C384.17 77.96, 387.81 120.41, 386 143 C389.51 163.36, 374.81 171.53, 354 175 C273.56 178.56, 187.7 179.43, 32 175 C9.35 175.54, 0.34 161.46, 0 143 C-3.59 109.15, -0.76 77.8, 0 32 C-3.01 10.26, 12.16 -2.82, 32 0" stroke="none" stroke-width="0" fill="#f4f7fa"/>
+<path d="M32 0 C97.76 0.56, 163.47 0.32, 354 0 M32 0 C156.21 -0.44, 281.61 0.29, 354 0 M354 0 C376.06 -1.28, 386.85 9.12, 386 32 M354 0 C374.75 -0.68, 386.77 12.72, 386 32 M386 32 C388.13 68.12, 386.97 103.1, 386 143 M386 32 C384.85 56.61, 385.2 82.55, 386 143 M386 143 C387.07 163.84, 375.71 173.9, 354 175 M386 143 C383.92 166.14, 374.49 175.13, 354 175 M354 175 C249.61 177.95, 143.68 177.62, 32 175 M354 175 C277.27 176.52, 199.62 176.11, 32 175 M32 175 C10.77 176.24, -1.74 165.87, 0 143 M32 175 C9.97 175.42, 1.24 163.97, 0 143 M0 143 C-0.7 115.73, -0.87 85.76, 0 32 M0 143 C-1.46 103.07, -0.36 64.85, 0 32 M0 32 C-0.27 9.96, 9.96 0.71, 32 0 M0 32 C1.74 12.34, 9.29 -0.25, 32 0" stroke="#485d76" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(1211.923 498.5) rotate(0 125.077 23.75)">
+<text x="125.077" y="33.478" font-family="sans-serif" font-size="38px" fill="#485d76" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Local Chromium</text>
+</g>
+<g transform="translate(1191.455 563) rotate(0 145.545 18.75)">
+<text x="145.545" y="26.43" font-family="sans-serif" font-size="30px" fill="#182d46" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Default or fallback</text>
+</g>
+<g stroke-linecap="round">
+<g transform="translate(774 577.5) rotate(0 0 42)">
+<path d="M0 0 C1.66 15.14, 0.73 33.66, 0 84" stroke="#694699" stroke-width="2.5" fill="none" stroke-dasharray="8 10"/>
+</g>
+<g transform="translate(774 577.5) rotate(0 0 42)">
+<path d="M-8.15 60.37 C-4.92 63.27, -4.19 69.49, 0 84" stroke="#694699" stroke-width="2.5" fill="none"/>
+</g>
+<g transform="translate(774 577.5) rotate(0 0 42)">
+<path d="M8.95 60.66 C8.69 63.37, 5.94 69.53, 0 84" stroke="#694699" stroke-width="2.5" fill="none"/>
+</g>
+</g>
+<mask/>
+<g stroke-linecap="round" transform="translate(411 678) rotate(0 363.5 56.5)">
+<path d="M28.25 0 C194.29 0.64, 360.36 1.43, 698.75 0 C716.16 2.79, 724.38 10.8, 727 28.25 C723.92 49.24, 728.78 63.64, 727 84.75 C723.63 104.75, 719.95 110.04, 698.75 113 C486.83 114.76, 276.78 114.31, 28.25 113 C7.35 109.7, -2.55 104.58, 0 84.75 C2.38 70.07, 0.61 55.59, 0 28.25 C-2.16 11.32, 8.86 -3.48, 28.25 0" stroke="none" stroke-width="0" fill="#f4edff"/>
+<path d="M28.25 0 C164.62 -3.04, 301.29 -2.25, 698.75 0 M28.25 0 C169.27 0.91, 310.54 1.36, 698.75 0 M698.75 0 C718.96 -0.59, 728.71 9.59, 727 28.25 M698.75 0 C716.88 0.36, 729.16 9.77, 727 28.25 M727 28.25 C725.89 46.6, 728.45 66.89, 727 84.75 M727 28.25 C726.33 43.49, 727.63 57.84, 727 84.75 M727 84.75 C726.84 104.02, 718.49 113.64, 698.75 113 M727 84.75 C725.91 101.97, 715.44 114.07, 698.75 113 M698.75 113 C450.8 113.34, 204.01 112.3, 28.25 113 M698.75 113 C501.08 110.8, 303.41 110.84, 28.25 113 M28.25 113 C7.93 111.79, -1.91 101.66, 0 84.75 M28.25 113 C11.54 111.8, 2.13 102.88, 0 84.75 M0 84.75 C1.86 70.63, -0.03 56.98, 0 28.25 M0 84.75 C-0.83 63.01, 0.35 41.79, 0 28.25 M0 28.25 C-0.17 8.39, 9.97 0.38, 28.25 0 M0 28.25 C-0.13 9.15, 9.31 1.82, 28.25 0" stroke="#694699" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(504.644 714.5) rotate(0 269.856 20)">
+<text x="269.856" y="28.192" font-family="sans-serif" font-size="32px" fill="#694699" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">SQLite  ·  recipes and lessons</text>
+</g>
+<g transform="translate(787.615 596) rotate(0 99.385 16.25)">
+<text x="99.385" y="22.906" font-family="sans-serif" font-size="26px" fill="#694699" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">revisions + notes</text>
+</g>
+</svg>

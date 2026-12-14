@@ -1,0 +1,20 @@
+{
+  "name": "r0bin-browser-loop",
+  "version": "0.1.0",
+  "description": "A small MCP server for learning, replaying and repairing browser recipes",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.2.0" },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test",
+    "demo": "node demo/chore.mjs",
+    "bench": "node demo/bench.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "playwright": "1.64.1",
+    "zod": "4.6.7"
+  }
+}
