@@ -1,3 +1,6 @@
+import { mkdirSync } from "node:fs";
+import { dirname } from "node:path";
+import { profile } from "./login-profile.mjs";
 import { DatabaseSync } from "node:sqlite";
 import { z } from "zod";
 
@@ -50,8 +53,29 @@ export function checkParameters(spec, inputs) {
 
 export class ActionStore {
   constructor(file) {
-    this.db = new DatabaseSync(file);
-    this.db.exec(`PRAGMA journal_mode=WAL; PRAGMA busy_timeout=4000;
+    try {
+      if (file !== ":memory:") mkdirSync(dirname(file), { recursive: true, mode: 0o700 });
+      this.db = new DatabaseSync(file);
+      this.db.exec("PRAGMA busy_timeout=4000");
+      if (this.db.prepare("PRAGMA quick_check").get().quick_check !== "ok") {
+        throw new Error("Integrity check failed.");
+      }
+      this.initialize();
+      // Also check the JSON payloads. SQLite can be healthy with invalid rows.
+      for (const row of this.db.prepare("SELECT name, recipe FROM recipes").iterate()) {
+        if (recipe.parse(JSON.parse(row.recipe)).name !== row.name) throw new Error("Name mismatch.");
+      }
+      for (const row of this.db.prepare("SELECT prompts FROM login_profiles").iterate()) {
+        profile.parse(JSON.parse(row.prompts));
+      }
+    } catch {
+      this.db?.close();
+      throw new Error("Cannot open LOOP_DB. Check permissions, locks and database integrity. Restore a backup or set LOOP_DB to a fresh path or :memory:.");
+    }
+  }
+
+  initialize() {
+    this.db.exec(`PRAGMA journal_mode=WAL;
       CREATE TABLE IF NOT EXISTS recipes (
         owner TEXT NOT NULL, site TEXT NOT NULL, name TEXT NOT NULL, revision INTEGER NOT NULL,
         recipe TEXT NOT NULL, PRIMARY KEY(owner, site, name, revision)

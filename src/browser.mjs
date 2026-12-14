@@ -33,15 +33,15 @@ async function cloudBrowser(key) {
   }
 }
 
-async function localBrowser() {
+async function localBrowser(channel) {
   const browser = await chromium.launch({
-    channel: process.env.BROWSER_CHANNEL || undefined, chromiumSandbox: true,
+    channel, chromiumSandbox: true,
   });
   return { browser, release: () => browser.close() };
 }
 
 // Probe a fresh page before selecting a backend. Never retry a task on disconnect.
-export async function openBrowser({ key, cloud = cloudBrowser, local = localBrowser } = {}) {
+export async function openBrowser({ key, channel, backend = "auto", cloud = cloudBrowser, local = localBrowser } = {}) {
   if (key?.trim()) {
     let remote;
     try {
@@ -51,7 +51,14 @@ export async function openBrowser({ key, cloud = cloudBrowser, local = localBrow
       return { ...remote, backend: "notte" };
     } catch {
       await remote?.release().catch(() => {});
+      if (backend === "notte") throw new Error("Notte startup failed. Check NOTTE_API_KEY or use BROWSER_BACKEND=auto for local fallback.");
     }
   }
-  return { ...await local(), backend: "local", fallback: Boolean(key?.trim()) };
+  try {
+    const reason = key?.trim() ? "Notte startup failed" :
+      backend === "local" ? "Local browser requested" : "NOTTE_API_KEY absent";
+    return { ...await local(channel), backend: "local", fallback: Boolean(key?.trim()), reason };
+  } catch {
+    throw new Error("Local Chromium could not start. Run npx playwright install chromium, check system dependencies and unset BROWSER_CHANNEL to use the bundled browser.");
+  }
 }

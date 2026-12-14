@@ -12,7 +12,7 @@ export async function bindBrowser(client) {
     const tool = names.get(name);
     if (!tool) throw new Error("Unknown browser tool.");
     const result = await client.callTool({ name: tool.name, arguments: args });
-    if (result.isError) throw new Error(`${name} failed.`);
+    if (result.isError) throw new Error(result.content[0]?.text || `${name} failed.`);
     return JSON.parse(result.content[0].text);
   }
   const { backend } = await call("browser__open");

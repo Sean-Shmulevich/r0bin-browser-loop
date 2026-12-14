@@ -5,9 +5,10 @@
   "license": "MIT",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=24.2.0" },
+  "engines": { "node": "26.10.0" },
   "scripts": {
-    "start": "node src/server.mjs",
+    "start": "node src/server.mjs --env",
+    "mcp:config": "node src/client-config.mjs",
     "test": "node --test",
     "demo": "node demo/chore.mjs",
     "bench": "node demo/bench.mjs"

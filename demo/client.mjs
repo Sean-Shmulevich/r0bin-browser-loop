@@ -8,7 +8,12 @@ export async function withClient(work) {
   const client = new Client({ name: "chore-demo", version: "0.1.0" });
   const transport = new StdioClientTransport({
     command: process.execPath, args: [fileURLToPath(new URL("../src/server.mjs", import.meta.url))],
-    env: { LOOP_DB: ":memory:", BROWSER_BACKEND: "local", BROWSER_CHANNEL: process.env.BROWSER_CHANNEL || "" },
+    env: {
+      LOOP_DB: ":memory:", BROWSER_BACKEND: "local",
+      BROWSER_CHANNEL: process.env.BROWSER_CHANNEL || "",
+      ...(process.env.PLAYWRIGHT_BROWSERS_PATH
+        ? { PLAYWRIGHT_BROWSERS_PATH: process.env.PLAYWRIGHT_BROWSERS_PATH } : {}),
+    },
   });
   await client.connect(transport);
   async function call(name, args = {}) {
